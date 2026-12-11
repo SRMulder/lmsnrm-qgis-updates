@@ -3,12 +3,12 @@
   "repository": "SRMulder/lmsnrm-qgis-updates",
   "plugins": {
     "rws_toolbar": {
-      "name": "LMSNRM Toolbar 0.9.30",
-      "version": "0.9.30",
+      "name": "LMSNRM Toolbar 0.9.42",
+      "version": "0.9.42",
       "qgis_minimum": "3.28",
       "qgis_maximum": "4.99",
-      "sha256": "a5d49ac9aa7cf0b85a58c1ebcaf6d7ccb3638a92f870f2f6a2988e2f6ef34917",
-      "asset_api_url": "https://raw.githubusercontent.com/SRMulder/lmsnrm-qgis-updates/main/packages/rws_toolbar_0.9.30.zip"
+      "sha256": "36cf328c1caa7c82ff5e6a4534c42cc07f526bf33055a03faec940350c93aced",
+      "asset_api_url": "https://raw.githubusercontent.com/SRMulder/lmsnrm-qgis-updates/main/packages/rws_toolbar_0.9.42.zip"
     }
   }
 }
